@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="project _Detail.css"> 
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html">← Portfolio</a>
+            <div class="nav-links">
+                <a href="#about-project">About Project</a>
+                <a href="#project-gallery">Gallery</a>
+                <a href="#video-section">Video</a>
+                <a href="#tools-section">Tools</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="project-details">
+            <h1 id="project-title"></h1>
+
+            <img class="image\1.jpeg" id="main-image" src="" alt="Main project image">
+
+            <section id="about-project">
+                <h2 style="font-size: 2rem; color: var(--primary-color); text-align: center; margin-bottom: 1rem;">About This Project</h2> 
+                <p id="project-description-1"></p>
+                <p id="project-description-2"></p>
+            </section>
+
+            <section id="project-gallery">
+                <h2 style="font-size: 2rem; color: var(--primary-color); text-align: center; margin-top: 2rem; margin-bottom: 1.5rem;">Project Gallery</h2>
+                <div class="gallery" id="project-gallery-container">
+                </div>
+            </section>
+            
+            <section id="video-section">
+                <h2 style="font-size: 2rem; color: var(--primary-color); text-align: center; margin-top: 2rem; margin-bottom: 1.5rem;">Project Overview Video</h2>
+                <div class="video-container">
+                    <video controls src="your-video-file-name.mp4" style="width: 100%; border-radius: 8px; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);"></video>
+                </div>
+            </section>
+
+            <div class="tools-section" id="tools-section">
+                <h2>Tools and Technologies</h2>
+                <ul class="tools-list" id="tools-list">
+                </ul>
+            </div>
+
+            <a href="#" target="_blank" class="github-btn" id="github-link">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: var(--dark-text);">
+                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.809 1.305 3.493.998.108-.778.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.046.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.601.797.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                </svg>
+                View on GitHub
+            </a>
+        </div>
+    </main>
+
+    <script>
+        const projects = {
+            sales: {
+                title: "Sales Performance Analysis Dashboard",
+                description1: "This project focuses on analyzing customer feedback and evaluations through an interactive dashboard. It visualizes customer demographics, visit purposes, booking sources, and satisfaction levels. The insights highlight overall ratings, promoters vs. detractors, and key service aspects, helping businesses improve customer experience and make data-driven decisions.",
+                description2: "The project aimed to design a comprehensive dashboard for analyzing customer satisfaction and service quality. Data was collected from customer surveys and structured into interactive visualizations. The dashboard tracks key metrics such as average rating scores, satisfaction levels across different service areas (room, staff, facilities, restaurant), and booking sources. It also segments customers into promoters, passives, and detractors, allowing businesses to understand loyalty trends. By combining demographic insights with evaluation results, the project provides actionable recommendations to enhance service quality, improve customer retention, and optimize overall business performance.",
+                mainImage: "Data/Projects/Project One/p1.jpeg",
+                galleryImages: [
+                    "Data/Projects/Project One/p1.jpeg",
+                    "Data/Projects/Project One/p11.jpeg",
+                    "Data/Projects/Project One/p12.jpeg"
+                ],
+                tools: [
+                    
+                    { name: "Excel", tooltip: "Used Excel as the main tool for data cleaning, organizing, and analyzing raw sales and feedback records to generate meaningful insights." },
+                    { name: "pivot Table", tooltip: "Applied PivotTables to summarize large datasets, compare categories, track yearly trends, and calculate profits, costs, and discount impacts efficiently." },
+                    { name: "Excel Dashboard", tooltip: "Created an interactive dashboard in Excel to visualize sales and customer feedback data, showing KPIs like revenue, profit, and satisfaction levels in a clear and actionable way." },
+                    { name: "Power Query", tooltip: "Power Query is a robust, self-service ETL engine that seamlessly connects to diverse data sources, enabling users to clean, transform, and shape raw data into unified, analytic-ready models for business intelligence." }
+                ],
+                githubLink: "https://github.com/ayaamohsen294-ui/Sales-Performance-Analysis-Dashboard.git",
+                videoPath: ""
+            },
+            customer: {
+                title: "Customer Behavior Analysis",
+                description1: "In this project, I applied machine learning algorithms to segment customers based on their purchasing behavior. This enabled the marketing team to target them with personalized campaigns, significantly improving engagement and conversion rates.",
+                description2: "I performed data cleaning with SQL and created a detailed report in Power BI. The main outcome was the identification of four key customer segments, which were used to tailor marketing strategies. Personalized campaigns resulted in a 20% increase in conversion rate.",
+                mainImage: "Data/Projects/Project Two/p2.jpeg",
+                galleryImages: [
+                    "Data/Projects/Project Two/p2.jpeg",
+                    "Data/Projects/Project Two/p22.jpeg",
+                    "Data/Projects/Project Two/p23.jpeg"
+                ],
+                tools: [
+                    { name: "Excel", tooltip: "Used Excel as the main tool for data cleaning, organizing, and analyzing raw sales and feedback records to generate meaningful insights." },
+                    { name: "pivot Table", tooltip: "Applied PivotTables to summarize large datasets, compare categories, track yearly trends, and calculate profits, costs, and discount impacts efficiently." },
+                    { name: "Excel Dashboard", tooltip: "Created an interactive dashboard in Excel to visualize sales and customer feedback data, showing KPIs like revenue, profit, and satisfaction levels in a clear and actionable way." },
+                    { name: "Power Query", tooltip: "Power Query is a robust, self-service ETL engine that seamlessly connects to diverse data sources, enabling users to clean, transform, and shape raw data into unified, analytic-ready models for business intelligence." }
+                ],
+                githubLink: "https://github.com/ayaamohsen294-ui/Feedback-Analysis-Dashboard.git",
+                videoPath: ""
+            },
+            Comprehensive_Sales: {
+                title: "Comprehensive Sales Data Analysis Visualization",
+                description1: "This project features a comprehensive Sales Performance Dashboard for the Vrinda Store, built on an end-to-end analysis of raw transactional data., My process involved meticulous data cleaning, robust modeling, and visualizing key KPIs (Revenue, Orders, Status), the final dashboard delivers actionable insights into sales trends across channels and demographics, directly empowering strategic decision-making and optimizing business growth.",
+                description2: "A focused Vrinda Store Sales Dashboard project designed to maximize revenue and operational efficiency through data., I delivered expert analysis, transforming raw transactional data into clear visualization of KPIs (Revenue, Status, Orders) and trends ,the result is a strategic monitoring tool providing immediate, actionable insights into channel and demographic performance for confident decision-making.",
+                mainImage: "Data/Projects/Project Three/p3.jpeg",
+                galleryImages: [
+                    "Data/Projects/Project Three/p3.jpeg",
+                    "Data/Projects/Project Three/p31.jpeg",
+                    "Data/Projects/Project Three/p32.jpeg"
+                ],
+                tools: [
+                    { name: "Excel", tooltip: "Used Excel as the main tool for data cleaning, organizing, and analyzing raw sales and feedback records to generate meaningful insights." },
+                    { name: "pivot Table", tooltip: "Applied PivotTables to summarize large datasets, compare categories, track yearly trends, and calculate profits, costs, and discount impacts efficiently." },
+                    { name: "Excel Dashboard", tooltip: "Created an interactive dashboard in Excel to visualize sales and customer feedback data, showing KPIs like revenue, profit, and satisfaction levels in a clear and actionable way." },
+                    { name: "Power Query", tooltip: "Power Query is a robust, self-service ETL engine that seamlessly connects to diverse data sources, enabling users to clean, transform, and shape raw data into unified, analytic-ready models for business intelligence." }
+                ],
+                githubLink: "https://github.com/ayaamohsen294-ui/Comprehensive-Sales-Data-Analysis-Visualization.git",
+                videoPath: ""
+            },
+        };
+
+        function getProjectNameFromUrl() {
+            const urlParams = new URLSearchParams(window.location.search);
+            return urlParams.get('project');
+        }
+
+        function displayProjectDetails() {
+            const projectName = getProjectNameFromUrl();
+            const project = projects[projectName];
+
+            if (project) {
+                document.title = project.title + " | Project Details";
+                document.getElementById('project-title').textContent = project.title;
+                document.getElementById('main-image').src = project.mainImage;
+                document.getElementById('main-image').alt = project.title + " image";
+                document.getElementById('project-description-1').textContent = project.description1;
+                document.getElementById('project-description-2').textContent = project.description2;
+
+                const galleryContainer = document.getElementById('project-gallery-container');
+                galleryContainer.innerHTML = '';
+                project.galleryImages.forEach(src => {
+                    const img = document.createElement('img');
+                    img.src = src;
+                    img.alt = "Secondary project image";
+                    galleryContainer.appendChild(img);
+                });
+
+                const toolsList = document.getElementById('tools-list');
+                toolsList.innerHTML = '';
+                project.tools.forEach(tool => {
+                    const li = document.createElement('li');
+                    li.classList.add('tool-item');
+                    li.textContent = tool.name;
+                    const tooltipSpan = document.createElement('span');
+                    tooltipSpan.classList.add('tooltip');
+                    tooltipSpan.textContent = tool.tooltip;
+                    li.appendChild(tooltipSpan);
+                    toolsList.appendChild(li);
+                });
+
+                document.getElementById('github-link').href = project.githubLink;
+
+                // Add the video section
+                const videoSection = document.getElementById('video-section');
+                const videoElement = videoSection.querySelector('video');
+                if (videoElement && project.videoPath) {
+                    videoElement.src = project.videoPath;
+                } else if (!project.videoPath) {
+                    // Hide the video section if no video path is provided
+                    videoSection.style.display = 'none';
+                }
+
+            } else {
+                document.getElementById('project-title').textContent = "Project Not Found";
+                document.getElementById('main-image').style.display = 'none';
+                document.getElementById('project-description-1').textContent = "Please go back to the homepage and select a valid project.";
+                document.getElementById('project-description-2').style.display = 'none';
+                document.getElementById('project-gallery-container').style.display = 'none';
+                document.getElementById('tools-section').style.display = 'none';
+                document.getElementById('github-link').style.display = 'none';
+                document.getElementById('video-section').style.display = 'none';
+            }
+        }
+        document.addEventListener('DOMContentLoaded', displayProjectDetails);
+    </script>
+</body>
+</html>
